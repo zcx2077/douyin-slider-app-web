@@ -44,11 +44,13 @@
 - [GeeTest 纯协议与识别](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [TikTok 滑块 App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
+- [航空航司爬虫](https://github.com/zcx2077/airline-flight-data-crawler)
 - [回到主页](https://github.com/zcx2077/zcx2077)
 
 ## 技术交流
 
 - QQ：**262076739**（备注 GitHub）
+- Telegram：[bibilabu4399](https://t.me/bibilabu4399)
 - 可以聊：BdTuring / rmc-captcha 协议链路、补环境字段对齐、签名与参数排查、版本差异、失败码分析
 - 不公开：核心实现代码、密钥、环境样本、可直接复用的成品
 
@@ -102,11 +104,13 @@
 - [GeeTest pure protocol & recognition](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [TikTok slider App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
+- [Airline flight data crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 - [Back to profile](https://github.com/zcx2077/zcx2077)
 
 ### Technical exchange
 
 - QQ: **262076739** (just mention GitHub)
+- Telegram: [bibilabu4399](https://t.me/bibilabu4399)
 - Happy to discuss: BdTuring / rmc-captcha protocol flows, environment field alignment, signature and parameter debugging, version differences, failure code analysis
 - Not shared: core implementation code, keys, environment samples, or ready-to-use end products
 
